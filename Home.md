@@ -1,4 +1,5 @@
 Welcome to the Ping-Pong wiki!
+
 ##1
 How to play?
 Player A: use arrow keys to move
